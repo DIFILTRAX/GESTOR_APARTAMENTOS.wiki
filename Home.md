@@ -12,7 +12,8 @@ Esta wiki explica la estructura inicial de un proyecto en Django y los comandos 
    source venv/bin/activate   # Linux/Mac
    venv\Scripts\activate      # Windows
 
-pip install django
+  ```bash
+  pip install django
 
 django-admin --version
 
