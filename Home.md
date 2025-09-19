@@ -15,11 +15,14 @@ Esta wiki explica la estructura inicial de un proyecto en Django y los comandos 
   ```bash
   pip install django
 
-2 Instalar Django:
-django-admin --version
+Instalar Django:
 
-Crear un nuevo proyecto
-django-admin startproject nombre_proyecto
+pip install django
+
+
+Verificar instalación:
+
+django-admin --version
 
 
 Esto genera la estructura inicial del proyecto con:
