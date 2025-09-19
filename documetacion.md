@@ -39,7 +39,7 @@ El problema central radica en la **ausencia de un medio tecnológico confiable y
 - Retrasos en notificaciones de obligaciones.  
 - Falta de trazabilidad en pagos y sanciones.  
 
-👉 Se requiere un sistema que fortalezca la **confianza de la comunidad** y mejore la **eficiencia y transparencia administrativa**.  
+
 
 ---
 
