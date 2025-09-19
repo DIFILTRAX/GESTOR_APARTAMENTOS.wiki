@@ -58,10 +58,7 @@ El proyecto consiste en el **desarrollo de un aplicativo web responsive** para l
 
 ##  Objetivo General  
 
-Desarrollar un **aplicativo web** que optimice la gestión administrativa de apartamentos, logrando una **eficiencia operativa del 15–20%** mediante:  
-- Automatización de procesos clave.  
-- Administración estructurada de pagos, mantenimiento, ocupación y avisos comunitarios.  
-
+Desarrollar un aplicativo web que optimice la gestión y administración de apartamentos, mejorando la eficiencia operativa en un 15–20% mediante la automatización de procesos clave, facilitando una administración estructurada de pagos, mantenimiento, ocupación, avisos para la comunidad.
 ---
 
 ##  Objetivos Específicos  
