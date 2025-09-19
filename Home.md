@@ -9,7 +9,13 @@ Esta wiki explica la estructura inicial de un proyecto en Django y los comandos 
 1. Crear entorno virtual (recomendado):
    ```bash
    python -m venv venv
-   source venv/bin/activate   # Linux/Mac
    venv\Scripts\activate      # Windows
 
-pip install django
+2.Instalar Django:
+   ```bash
+   pip install django
+
+
+3.Verificar instalación:
+
+django-admin --version
