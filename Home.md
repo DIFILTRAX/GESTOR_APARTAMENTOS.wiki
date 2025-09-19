@@ -15,6 +15,7 @@ Esta wiki explica la estructura inicial de un proyecto en Django y los comandos 
   ```bash
   pip install django
 
+2 Instalar Django:
 django-admin --version
 
 Crear un nuevo proyecto
