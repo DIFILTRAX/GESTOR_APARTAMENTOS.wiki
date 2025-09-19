@@ -23,6 +23,8 @@ Esto ocasiona:
 - Reduzca deficiencias actuales de administración.  
 
 ---
+<img width="1011" height="542" alt="image" src="https://github.com/user-attachments/assets/8cf45dba-8d9b-4583-bce9-c4fbacf5b16b" />
+
 
 ##  Identificación del PIN  
 
