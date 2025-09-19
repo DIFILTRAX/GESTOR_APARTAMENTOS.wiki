@@ -101,3 +101,5 @@ Desarrollar un **aplicativo web** que optimice la gestión administrativa de apa
 - Consultas rápidas, reportes dinámicos e historiales administrativos.  
 - Escalabilidad para integrar módulos futuros (pagos en línea, reservas, estadísticas).  
 
+<img width="1201" height="631" alt="image" src="https://github.com/user-attachments/assets/7ac6901b-fb8c-4252-b9b7-2f2e8c4b06fa" />
+
